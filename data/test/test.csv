@@ -1,0 +1,7 @@
+组件名称,作用,备注
+DocumentLoader,加载各种格式的文档,支持txt/csv/pdf/docx/xlsx/md
+TextSplitter,将长文档切分成小块,chunk_size=500
+EmbeddingModel,将文本转换为向量,text-embedding-v2 1536维
+VectorStore,存储向量并支持相似度搜索,Milvus
+Retriever,检索相关文档并生成回答,Top-K 检索
+LLM,生成最终回答,qwen3.7-plus

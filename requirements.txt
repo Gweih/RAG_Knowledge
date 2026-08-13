@@ -1,0 +1,25 @@
+# pip install -r requirements.txt
+
+# 核心依赖
+langchain-community>=0.0.20
+langchain-milvus>=0.1.0
+langchain-text-splitters>=0.0.1
+pymilvus>=2.3.0
+
+# 模型服务
+dashscope>=1.14.0
+openai>=1.0.0
+
+# Web 框架
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0
+
+# 文档处理
+pypdf>=3.0.0
+docx2txt>=0.8
+pandas>=2.0.0
+openpyxl>=3.1.0
+unstructured>=0.10.0
+networkx>=3.6.1
+msoffcrypto-tool>=6.0.0

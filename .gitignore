@@ -1,0 +1,29 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 环境变量（密钥！）=====
+.env
+.env.local
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== Node / Vue =====
+node_modules/
+dist/
+npm-debug.log*
+
+# ===== 运行时数据（个人文档、状态文件）=====
+data/uploads/*
+!data/uploads/README.md
+data/document_tracker.json
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
